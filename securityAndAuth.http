@@ -1,0 +1,38 @@
+@securityAndAuth_HostAddress = http://localhost:5238
+
+POST http://localhost:5238/api/auth/register
+Content-Type: application/json
+##Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VybmFtZTEiLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJBZG1pbiIsImp0aSI6IjcyMTVlY2FiLTYyOWMtNDJmNi05ZGFkLTAxNTZjY2E5YzRhMyIsImV4cCI6MTc2MzkwODU2MCwiaXNzIjoiU2FmZVZhdWx0IiwiYXVkIjoiU2FmZVZhdWx0RnJvbnRFbmQifQ.c5Vwyl1Da1lkqpCi1zVgN51QyGqA575Rz_Dzw1c-dmE
+
+{
+    "UserName": "username11",
+    "Email" : "emailka@gmai.com",
+    "Password": "12345@Sssa",
+    "Role" : "User"
+}
+
+#"12345@Sssa"#1234
+
+
+###
+POST http://localhost:5238/api/auth/login
+Content-Type: application/json
+
+{
+   "UserName": "username11",
+    "Email" : "emailka@gmai.com",
+    "Password": "12345@Sssa",
+    "Role" : "User"
+}
+
+###
+GET  http://localhost:5238/api/auth/dashboard
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VybmFtZTEiLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJBZG1pbiIsImp0aSI6IjcyMTVlY2FiLTYyOWMtNDJmNi05ZGFkLTAxNTZjY2E5YzRhMyIsImV4cCI6MTc2MzkwODU2MCwiaXNzIjoiU2FmZVZhdWx0IiwiYXVkIjoiU2FmZVZhdWx0RnJvbnRFbmQifQ.c5Vwyl1Da1lkqpCi1zVgN51QyGqA575Rz_Dzw1c-dmE
+
+###
+GET  http://localhost:5238/api/auth/select
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VybmFtZTExIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiVXNlciIsImp0aSI6IjRjMDYxYjRjLWZkZWUtNDUzYS05MzBjLTgxZWRkNWYxM2E2ZiIsImV4cCI6MTc2MzkwOTkwNCwiaXNzIjoiU2FmZVZhdWx0IiwiYXVkIjoiU2FmZVZhdWx0RnJvbnRFbmQifQ.tS1OaWpc3Wn8Be9peasamzPpKNEuAy_5YcthRkfYGII
+
+###
+GET  http://localhost:5238/api/auth/select
+Authorization : Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VybmFtZTEiLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJBZG1pbiIsImp0aSI6IjcyMTVlY2FiLTYyOWMtNDJmNi05ZGFkLTAxNTZjY2E5YzRhMyIsImV4cCI6MTc2MzkwODU2MCwiaXNzIjoiU2FmZVZhdWx0IiwiYXVkIjoiU2FmZVZhdWx0RnJvbnRFbmQifQ.c5Vwyl1Da1lkqpCi1zVgN51QyGqA575Rz_Dzw1c-dmE
